@@ -1,20 +1,5 @@
-Welcome to the Flipper-Phoenix wiki!
-[Morse-flasher.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469544/Morse-flasher.md)
-[_Sidebar.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469545/_Sidebar.md)
-[Nanny-cam.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469546/Nanny-cam.md)
-[DIY-module.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469547/DIY-module.md)
-[Versions.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469548/Versions.md)
-[First-steps.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469549/First-steps.md)
-[Known-issues.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469550/Known-issues.md)
-[How-to-collaborate.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469551/How-to-collaborate.md)
-[Firmware-mode.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469552/Firmware-mode.md)
-[Home.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469553/Home.md)
-[Compilation-of-the-firmware.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469554/Compilation-of-the-firmware.md)
-[Features.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469555/Features.md)
-[Compilation-of-the-faps.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469556/Compilation-of-the-faps.md)
-[Camera.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469557/Camera.md)
-[Marauder.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469558/Marauder.md)
-[Motion-detection.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469559/Motion-detection.md)
-[QR-code-reader.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469560/QR-code-reader.md)
-[Troubleshooting.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469561/Troubleshooting.md)
-[Assembly.md](https://github.com/PaulGG-Code/Flipper-Phoenix/files/12469562/Assembly.md)
+> NOTE: The wiki is fairly incomplete. **Please feel free to add content and [collaborate](How-to-collaborate)**.
+
+Thanks for buying your Flipper Phoenix for Flipper Zero. The following documentation is split in two parts. The User manual intends to emulate a typical instruction manual for the end user, while the Developer manual documents details useful for compiling the firmware and faps.
+
+Enjoy!
