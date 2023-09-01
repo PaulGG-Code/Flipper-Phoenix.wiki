@@ -1,4 +1,4 @@
-To set up your Flipper Zero and the module firmware, simply follow [https://flipper.flipperphoenix.xyz/webinstaller](https://flipper.flipperphoenix.xyz/webinstaller).
+To set up your Flipper Zero and the module firmware, simply follow [https://flipper.flipperphoenix.xyz/webinstaller](https://flipper.flipperphoenix.xyz/webinstaller) if you want to keep using the Version 1 flasher, otherwise you can go to [https://flipperphoenix.xyz/webinstaller](https://flipperphoenix.xyz/webinstaller) for the V2 flasher. 
 
 This will give you access to the following features:
 
